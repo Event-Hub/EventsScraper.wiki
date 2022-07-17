@@ -1,4 +1,4 @@
-### Branch naming convention:
+### Branch naming convention
 
 `<type>/<taks_number>-<description>`
 
@@ -7,7 +7,7 @@ types:
 - `bigfix/...` - bugfixes
 - ...?
 
-### Commit naming convention:
+### Commit naming convention
 
 `<type>: <task_number> <description>`
 
