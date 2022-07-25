@@ -1,4 +1,4 @@
-# How to start application
+# How to start the application
 
 ## How to prepare dev environment
 - Open the command line in the EventsScraper directory
@@ -15,4 +15,5 @@
   - user: ```admin@admin.com```
   - password: ```admin```
 
-![img.png](img.png)
+
+![Screen shot from database](https://github.com/pdob-git/EventsScraper/blob/main/img.png)
