@@ -1,3 +1,3 @@
 # Selected Database schema
 
-![Database Schema](https://raw.githubusercontent.com/wiki/pdob-git/EventsScraper/event-scraper-entries-Page-1.png)
+![Database Schema](https://github.com/pdob-git/EventsScraper/blob/develop/docs/database-schema.png)
