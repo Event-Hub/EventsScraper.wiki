@@ -45,3 +45,10 @@
     |- EventController
 ```
 add architecture proposals
+
+
+
+
+
+Application Architecture diagram (2022-08-17)
+![](https://github.com/Event-Hub/EventsScraper/blob/develop/docs/EventHub.drawio.svg)
