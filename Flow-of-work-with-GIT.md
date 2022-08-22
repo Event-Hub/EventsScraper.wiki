@@ -4,7 +4,7 @@
 
 types: 
 - `feature/...` - new functionality
-- `bigfix/...` - bugfixes
+- `bugfix/...` - bugfixes
 - ...?
 
 ### Commit naming convention
@@ -17,6 +17,16 @@ types:
 - refactor - refactoring without behavior changes
 - other
 
+### Feature Branch Management
+Steps to keep clean branch flow. <br>
+What to do if you have in-work changes and a new merge appeared on develop branch
+```Bash
+git switch develop - Switch to develop branch
+git pull develop - Get changes on develop branch
+git switch [myfeaute_branch] - Change the active branch to your feature branch
+git rebase develop - Rebase your branch on top of develop branch
+git push origin [myfeaute_branch] --force - Update your branch on Github
+```
 ---
 
 Useful links:
